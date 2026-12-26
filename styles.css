@@ -1,0 +1,205 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: radial-gradient(ellipse at 50% 110%, #633b69 0%, #302342 38%, #17182f 72%, #101322 100%);
+    font-family: 'Poppins', sans-serif;
+    padding: 35px 15px;
+    color: #6d454b;
+    overflow-x: hidden;
+}
+
+/* Cielo nocturno y estrellas fugaces */
+.sky { position: fixed; inset: 0; z-index: 0; overflow: hidden; pointer-events: none; }
+.sky::before, .sky::after {
+    content: ""; position: absolute; top: -30%; left: 0; width: 100%; height: 160%;
+    background-image: radial-gradient(2px 2px at 20px 30px, #fff 98%, transparent), radial-gradient(1px 1px at 90px 80px, #ffe7ef 98%, transparent), radial-gradient(1px 1px at 160px 140px, #fff 98%, transparent), radial-gradient(2px 2px at 240px 50px, #f8d8ff 98%, transparent);
+    background-size: 280px 190px; opacity: .7; animation: twinkle 4s ease-in-out infinite alternate;
+}
+.sky::after { transform: translateY(90px); opacity: .35; animation-delay: -2s; }
+.sky { background: radial-gradient(ellipse at 18% 18%, #d18cb51c, transparent 27%), radial-gradient(ellipse at 84% 72%, #8c8cfa1c, transparent 32%); }
+.sky::before { background-image: radial-gradient(2px 2px at 20px 30px, #fff 98%, transparent), radial-gradient(1px 1px at 90px 80px, #ffe7ef 98%, transparent), radial-gradient(1px 1px at 160px 140px, #fff 98%, transparent), radial-gradient(2px 2px at 240px 50px, #f8d8ff 98%, transparent), radial-gradient(1px 1px at 130px 20px, #ffd9b8 98%, transparent); }
+.shooting-star { position: absolute; top: var(--top); left: var(--left); width: var(--length); height: 2px; border-radius: 50%; opacity: 0; background: linear-gradient(90deg, #fff, #ffd9f1 55%, transparent); box-shadow: 0 0 7px 1px #f4d8ff99; transform: rotate(-35deg); animation: shooting var(--duration) linear var(--delay) infinite; }
+@keyframes twinkle { to { opacity: .35; } }
+@keyframes shooting { 0%, 8% { opacity: 0; transform: translate(0,0) rotate(-35deg); } 12% { opacity: 1; } 42% { opacity: 0; transform: translate(-38vw,25vh) rotate(-35deg); } 100% { opacity: 0; transform: translate(-38vw,25vh) rotate(-35deg); } }
+
+.album {
+    max-width: 1100px;
+    margin: auto;
+    padding: 35px;
+    background: #fffaf6;
+    border: 1px solid #ead8d1;
+    box-shadow: 0 15px 50px #9b777522;
+    border-radius: 8px;
+    position: relative;
+    z-index: 1;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.header h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 55px;
+    color: #b66f7e;
+    font-weight: normal;
+}
+
+.header p {
+    font-size: 11px;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+    color: #b58e8b;
+}
+
+/* COLLAGE */
+
+.collage {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 190px;
+    gap: 22px;
+    position: relative;
+}
+
+.photo {
+    background: white;
+    padding: 9px 9px 32px;
+    box-shadow: 2px 5px 15px #6d454b25;
+    transform: rotate(var(--rotation));
+    transition: .35s ease;
+    position: relative;
+    cursor: zoom-in;
+}
+
+.photo:hover {
+    transform: rotate(0deg) scale(1.06);
+    z-index: 5;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.photo:nth-child(1) { --rotation: -3deg; }
+.photo:nth-child(2) { --rotation: 2deg; }
+.photo:nth-child(3) { --rotation: -2deg; }
+.photo:nth-child(4) { --rotation: 3deg; }
+.photo:nth-child(5) { --rotation: 2deg; }
+.photo:nth-child(6) { --rotation: -3deg; }
+.photo:nth-child(7) { --rotation: 3deg; }
+.photo:nth-child(8) { --rotation: -2deg; }
+.photo:nth-child(9) { --rotation: -2deg; }
+.photo:nth-child(10) { --rotation: 3deg; }
+.photo:nth-child(11) { --rotation: -3deg; }
+.photo:nth-child(12) { --rotation: 2deg; }
+
+/* CENTRO */
+
+.message {
+    grid-column: 2 / 4;
+    grid-row: 2 / 4;
+    z-index: 3;
+    background: #fff8f3ee;
+    border: 1px solid #e7c8c4;
+    border-radius: 5px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 8px 30px #76545a25;
+}
+
+.heart {
+    font-size: 28px;
+    color: #c47b89;
+    margin-bottom: 12px;
+}
+
+.message h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 39px;
+    color: #b66f7e;
+    font-weight: normal;
+    margin-bottom: 15px;
+}
+
+.message p {
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    line-height: 1.8;
+    max-width: 340px;
+    color: #79565b;
+}
+
+.date {
+    margin-top: 20px;
+    border-top: 1px solid #d9b9b7;
+    padding-top: 13px;
+    font-size: 14px;
+    letter-spacing: 5px;
+    color: #b66f7e;
+}
+
+.footer {
+    text-align: center;
+    margin-top: 38px;
+    font-family: 'Great Vibes', cursive;
+    font-size: 28px;
+    color: #b66f7e;
+}
+
+/* Vista ampliada estilo Polaroid */
+.lightbox { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; padding: 24px; background: #100e1bdc; backdrop-filter: blur(7px); opacity: 0; visibility: hidden; transition: .25s ease; }
+.lightbox.open { opacity: 1; visibility: visible; }
+.polaroid { position: relative; width: min(390px, 88vw); padding: 14px 14px 25px; background: #fffdf9; box-shadow: 0 18px 60px #0008; transform: rotate(-2deg) scale(.88); transition: transform .3s ease; text-align: center; }
+.lightbox.open .polaroid { transform: rotate(0) scale(1); }
+.polaroid img { display: block; width: 100%; max-height: 62vh; object-fit: contain; background: #eee8e5; }
+.polaroid p { padding: 18px 8px 4px; color: #a65e70; font: 24px 'Great Vibes', cursive; }
+.close-lightbox { position: absolute; top: -42px; right: 0; border: 0; background: transparent; color: white; font-size: 32px; cursor: pointer; }
+.photo:focus-visible { outline: 3px solid #d59aa8; outline-offset: 4px; }
+body.modal-open { overflow: hidden; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+    .album {
+        padding: 15px;
+    }
+
+    .header h1 {
+        font-size: 42px;
+    }
+
+    .collage {
+        grid-template-columns: repeat(2, 1fr);
+        grid-auto-rows: 140px;
+        gap: 12px;
+    }
+
+    .message {
+        grid-column: 1 / 3;
+        grid-row: 2 / 4;
+        padding: 15px;
+    }
+
+    .message h2 {
+        font-size: 30px;
+    }
+
+    .message p {
+        font-size: 12px;
+    }
+}
