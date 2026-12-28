@@ -58,6 +58,23 @@ body {
     color: #b58e8b;
 }
 
+.download-collage {
+    margin-top: 18px;
+    padding: 11px 20px;
+    border: 1px solid #c98594;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #c47b89, #9b637d);
+    box-shadow: 0 5px 14px #69455935;
+    color: #fffaf8;
+    font: 400 13px 'Poppins', sans-serif;
+    letter-spacing: .4px;
+    cursor: pointer;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+.download-collage:hover { transform: translateY(-2px); box-shadow: 0 8px 18px #69455950; }
+.download-collage:disabled { opacity: .65; cursor: wait; transform: none; }
+.download-collage:focus-visible { outline: 3px solid #d59aa8; outline-offset: 3px; }
+
 /* COLLAGE */
 
 .collage {
