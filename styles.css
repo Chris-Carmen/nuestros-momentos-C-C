@@ -107,18 +107,20 @@ body {
     display: block;
 }
 
-.photo:nth-child(1) { --rotation: -3deg; }
-.photo:nth-child(2) { --rotation: 2deg; }
-.photo:nth-child(3) { --rotation: -2deg; }
-.photo:nth-child(4) { --rotation: 3deg; }
-.photo:nth-child(5) { --rotation: 2deg; }
-.photo:nth-child(6) { --rotation: -3deg; }
-.photo:nth-child(7) { --rotation: 3deg; }
-.photo:nth-child(8) { --rotation: -2deg; }
-.photo:nth-child(9) { --rotation: -2deg; }
-.photo:nth-child(10) { --rotation: 3deg; }
-.photo:nth-child(11) { --rotation: -3deg; }
-.photo:nth-child(12) { --rotation: 2deg; }
+.photo:nth-of-type(1) { --rotation: -3deg; }
+.photo:nth-of-type(2) { --rotation: 2deg; }
+.photo:nth-of-type(3) { --rotation: -2deg; }
+.photo:nth-of-type(4) { --rotation: 3deg; }
+.photo:nth-of-type(5) { --rotation: 2deg; }
+.photo:nth-of-type(6) { --rotation: -3deg; }
+.photo:nth-of-type(7) { --rotation: 3deg; }
+.photo:nth-of-type(8) { --rotation: -2deg; }
+.photo:nth-of-type(9) { --rotation: -2deg; }
+.photo:nth-of-type(10) { --rotation: 3deg; }
+.photo:nth-of-type(11) { --rotation: -3deg; }
+.photo:nth-of-type(12) { --rotation: 2deg; }
+.photo:nth-of-type(13) { --rotation: -2deg; }
+.photo:nth-of-type(14) { --rotation: 2deg; }
 
 /* CENTRO */
 
