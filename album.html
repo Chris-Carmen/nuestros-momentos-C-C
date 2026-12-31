@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nuestros recuerdos ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css?v=4">
+</head>
+
+<body>
+
+<div class="sky" aria-hidden="true"></div>
+
+<div class="album">
+
+    <header class="header">
+        <h1>Un álbum de recuerdos</h1>
+        <p>Momentos que viven en el corazón</p>
+        <button class="download-collage" id="download-collage" type="button">Descarga collage</button>
+    </header>
+
+    <main class="collage">
+
+        <!-- Cambia las fotografías por las tuyas -->
+
+        <div class="photo" tabindex="0" role="button" aria-label="Ampliar Recuerdo 1">
+            <img src="fotos/01.jpg" alt="Recuerdo 1" data-caption="Tu sonrisa siempre encuentra el camino a mi corazón. ♡">
+        </div>
+
+        <div class="photo" tabindex="0" role="button" aria-label="Ampliar Recuerdo 2">
+            <img src="fotos/02.jpg" alt="Recuerdo 2" data-caption="A tu lado, hasta los días sencillos se vuelven mágicos. ✨">
+        </div>
+
+        <div class="photo" tabindex="0" role="button" aria-label="Ampliar Recuerdo 3">
+            <img src="fotos/03.jpg" alt="Recuerdo 3" data-caption="Qué suerte la mía de coincidir contigo en esta vida. 💗">
+        </div>
+
+        <div class="photo" tabindex="0" role="button" aria-label="Ampliar Recuerdo 4">
+            <img src="fotos/04.jpg" alt="Recuerdo 4" data-caption="Contigo, mi lugar favorito siempre está cerca. 🌙">
+        </div>
+
+        <div class="photo" tabindex="0" role="button" aria-label="Ampliar Recuerdo 5">
+            <img src="fotos/05.jpg" alt="Recuerdo 5" data-caption="Guardaría este instante una y mil veces. ♡">
+        </div>
+
+        <div class="photo" tabindex="0" role="button" aria-label="Ampliar Recuerdo 6">
+            <img src="fotos/06.jpg" alt="Recuerdo 6" data-caption="Eres mi casualidad favorita y mi elección de cada día. 🌷">
+        </div>
+
+        <!-- FRASE CENTRAL -->
+
+        <section class="message">
+            <div class="heart">♥</div>
+
+            <h2>Un día especial...</h2>
+
+            <p>
+                Cada momento contigo se convierte
+                en un recuerdo que quiero conservar
+                para siempre.
+            </p>
+
+            <div class="date">15 / 04 / 26</div>
+        </section>
+
+        <div class="photo" tabindex="0" role="button" aria-label="Ampliar Recuerdo 7">
+            <img src="fotos/07.jpg" alt="Recuerdo 7" data-caption="Cada aventura contigo se convierte en un tesoro. ✨">
+        </div>
+
+        <div class="photo" tabindex="0" role="button" aria-label="Ampliar Recuerdo 8">
+            <img src="fotos/08.jpg" alt="Recuerdo 8" data-caption="Tu abrazo tiene algo de hogar y un poquito de magia. 💞">
+        </div>
+
+        <div class="photo" tabindex="0" role="button" aria-label="Ampliar Recuerdo 9">
+            <img src="fotos/09.jpg" alt="Recuerdo 9" data-caption="Me haces feliz de esas formas que se quedan para siempre. ♡">
+        </div>
+
+        <div class="photo" tabindex="0" role="button" aria-label="Ampliar Recuerdo 10">
+            <img src="fotos/10.jpg" alt="Recuerdo 10" data-caption="Que nunca nos falten motivos para reír juntos. ☀️">
+        </div>
+
+        <div class="photo" tabindex="0" role="button" aria-label="Ampliar Recuerdo 11">
+            <img src="fotos/11.jpg" alt="Recuerdo 11" data-caption="En mi historia, mis capítulos favoritos son contigo. 📖">
+        </div>
+
+        <div class="photo" tabindex="0" role="button" aria-label="Ampliar Recuerdo 12">
+            <img src="fotos/12.jpg" alt="Recuerdo 12" data-caption="Y entre tantos recuerdos, te volvería a elegir. 💖">
+        </div>
+
+        <div class="photo" tabindex="0" role="button" aria-label="Ampliar Recuerdo 13">
+            <img src="fotos/13.jpg" alt="Recuerdo 13" data-caption="Lo más bonito de mis días es compartirlos contigo. 💝">
+        </div>
+
+        <div class="photo" tabindex="0" role="button" aria-label="Ampliar Recuerdo 14">
+            <img src="fotos/14.jpg" alt="Recuerdo 14" data-caption="Mi corazón siempre guarda un espacio para ti. 💘">
+        </div>
+
+    </main>
+
+    <footer class="footer">
+        Con cariño, para siempre ♥
+    </footer>
+
+</div>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+    <div class="polaroid">
+        <button class="close-lightbox" type="button" aria-label="Cerrar">×</button>
+        <img id="lightbox-image" src="" alt="">
+        <p id="lightbox-caption">Cada instante contigo merece quedarse para siempre ♡</p>
+    </div>
+</div>
+
+<script src="script.js?v=4" defer></script>
+
+</body>
+</html>
