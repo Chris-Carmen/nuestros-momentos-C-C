@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Una carta para ti ♥</title>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body { min-height: 100vh; margin: 0; padding: 28px 18px; display: grid; place-items: center; color: #67454d; font-family: Poppins,sans-serif; background: radial-gradient(ellipse at 50% 100%,#633b69 0,#302342 42%,#12152a 100%); }
+    body::before { content:""; position:fixed; inset:0; pointer-events:none; opacity:.58; background-image:radial-gradient(2px 2px at 24px 35px,#fff 98%,transparent),radial-gradient(1px 1px at 100px 80px,#ffe4ef 98%,transparent),radial-gradient(1px 1px at 190px 140px,#fff 98%,transparent),radial-gradient(2px 2px at 240px 50px,#f8d8ff 98%,transparent); background-size:260px 190px; animation:twinkle 4s ease-in-out infinite alternate; }
+    @keyframes twinkle { to { opacity:.24; } }
+    main { width:min(720px,100%); position:relative; padding:clamp(28px,6vw,58px); border:1px solid #ead8d1; border-radius:8px; background:#fffaf6f5; box-shadow:0 20px 70px #09071388; }
+    .heart { text-align:center; color:#c47b89; font-size:25px; }
+    h1 { margin:4px 0 26px; text-align:center; color:#b66f7e; font:normal clamp(48px,9vw,66px) 'Great Vibes',cursive; }
+    p { font:16px/1.95 'Playfair Display',serif; }
+    .saludo { color:#a65e70; font-weight:600; }
+    .firma { margin:30px 0 0; text-align:right; color:#a65e70; font:30px 'Great Vibes',cursive; }
+    .back { display:block; width:max-content; margin:32px auto 0; padding:10px 18px; border:1px solid #c98594; border-radius:999px; color:#a65e70; text-decoration:none; font-size:13px; transition:.2s ease; }
+    .back:hover,.back:focus-visible { color:white; background:#b66f7e; outline:none; }
+    @media(prefers-reduced-motion:reduce) { *,*::before,*::after { animation:none!important; transition:none!important; } }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="heart" aria-hidden="true">♥</div>
+    <h1>Para el amor de mi vida</h1>
+    <p class="saludo">Mi amor,</p>
+    <p>Quiero que sepas cuánto te amo y lo feliz que me hace compartir mi vida contigo. Gracias por cada sonrisa, cada abrazo y por todos esos momentos que hacen que cualquier día se sienta especial.</p>
+    <p>Al comenzar este nuevo año, deseo que nos traiga salud, alegría, sueños cumplidos y muchas aventuras juntos. Que nunca nos falten motivos para reír, abrazarnos fuerte y seguir creando recuerdos bonitos.</p>
+    <p>Deseo acompañarte en cada paso, celebrar tus alegrías y recordarte siempre lo valiosa que eres para mí. Mi deseo favorito para este año y para todos los que vienen es seguir juntos.</p>
+    <p class="firma">Feliz Año Nuevo, mi amor. Te amo muchísimo ♥</p>
+    <a class="back" href="index.html">Volver al menú</a>
+  </main>
+</body>
+</html>
